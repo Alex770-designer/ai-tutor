@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Tutor</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>🧠 AI Tutor</h1>
+
+    <div id="chat"></div>
+
+    <div class="input-area">
+      <select id="difficulty">
+        <option value="beginner">🟢 Beginner</option>
+        <option value="intermediate">🟡 Intermediate</option>
+        <option value="advanced">🔴 Advanced</option>
+      </select>
+
+      <input id="interests" placeholder="Interests (e.g. basketball)" />
+      <input id="subject" placeholder="Subject (e.g. physics)" />
+      <input id="concept" placeholder="Concept (e.g. momentum)" />
+      <button onclick="askTutor()">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
